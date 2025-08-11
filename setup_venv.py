@@ -1,4 +1,6 @@
 # This script sets up a virtual environment in the current directory if it doesn't exist, and prints activation instructions for Windows.
+# Copilot provided that code
+
 import os
 import sys
 import subprocess
