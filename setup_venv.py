@@ -32,8 +32,3 @@ print(f"To activate the virtual environment, run:\n{activate_script}")
 # After activation, you can install packages using the following command:
 #
 # pip install -r requirements.txt
-
-
-# After activation, you can install packages using the following command:
-#
-# pip install -r requirements.txt
